@@ -16,6 +16,11 @@ body {
     line-height: 1.6;
 }
 
+/* ---------- Headings ---------- */
+h1, h2, h3 {
+    line-height: 1.2;
+    font-weight: 600;
+}
 h1 {
     text-align: center;
     font-weight: 700;
@@ -47,4 +52,39 @@ code, pre {
 }
 mark {
     background-color: rgba(245, 166, 35, 0.35);
+}
+/* ---------- Components ---------- */
+.tagline {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #5a6b7d;
+    letter-spacing: 1px;
+}
+
+.btn {
+    background-color: #1f5fa8;
+    color: white;
+    font-family: inherit;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background-color: #5a6b7d;
+}
+
+.card {
+    background-color: white;
+}
+p {
+    color: red;
+}
+
+header p {
+    color: green;
+}
+
+header .tagline {
+    color: purple;
 }
