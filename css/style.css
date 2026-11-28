@@ -35,11 +35,12 @@ main {
 header {
     text-align: center;
     padding: 2rem 1rem;
-
     background-image:
         url("../images/pattern.png"),
         linear-gradient(135deg, #1f5fa8, #0b2d55);
-
+   background-size: auto, cover;
+background-repeat: repeat, no-repeat;
+    background-position: top left, center;
     color: white;
 }
 
@@ -295,14 +296,11 @@ aside {
 }
 
 /* ---------- Contact ---------- */
+/* ---------- Contact ---------- */
 #contact {
     background-image:
-        linear-gradient(
-            rgba(255, 255, 255, 0.88),
-            rgba(255, 255, 255, 0.88)
-        ),
+        linear-gradient(rgba(255,255,255,0.55), rgba(255,255,255,0.55)),
         url("../images/contact-bg.jpg");
-
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -343,4 +341,19 @@ footer {
 /* ---------- Dialog Backdrop ---------- */
 dialog::backdrop {
     background-color: rgba(11, 45, 85, 0.6);
+}
+/* ---------- Code Example Box ---------- */
+pre {
+    background-color: #22313f;
+    color: #f4f6f9;
+    padding: 1rem 1.5rem;
+    border: 1px solid #1f5fa8;
+    border-left: 4px solid #f5a623;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin: 1rem 0;
+}
+
+pre code {
+    color: inherit;
 }
