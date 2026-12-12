@@ -133,99 +133,125 @@
         </iframe>
     </aside>
 
-    <section id="skills">
-        <h2>Technical and Personal Skills</h2>
+   <section id="skills">
+    <h2>Technical and Personal Skills</h2>
 
-        <ul>
-            <li>Programming Languages
-                <ul>
-                    <li>C++</li>
-                    <li>JavaScript</li>
-                </ul>
-            </li>
-            <li>Web Development
-                <ul>
-                    <li><abbr title="HyperText Markup Language">HTML</abbr></li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                    <li>Node.js</li>
-                    <li>Express.js</li>
-                </ul>
-            </li>
-            <li>Database Management
-                <ul>
-                    <li>MySQL</li>
-                </ul>
-            </li>
-            <li>Personal Skills
-                <ul>
-                    <li>Teamwork</li>
-                    <li>Communication</li>
-                    <li>Problem Solving</li>
-                    <li>Presentation</li>
-                </ul>
-            </li>
-        </ul>
+    <div class="skills-grid">
 
-        <h3>Skill Levels</h3>
-        <p class="skill-level">
-            <label for="lvl-html">HTML</label>
-            <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
-        </p>
-        <p class="skill-level">
-            <label for="lvl-python">Python</label>
-            <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
-        </p>
-        <p class="skill-level">
-            <label for="lvl-js">JavaScript</label>
-            <meter id="lvl-js" value="0.2" min="0" max="1"
-                   low="0.3" high="0.7" optimum="1">20%</meter>
-        </p>
-        <p class="skill-level">
-            <label for="lvl-cpp">C++</label>
-            <meter id="lvl-cpp" value="0.5" min="0" max="1">50%</meter>
-        </p>
+        <!-- Block 1: Skills List -->
+        <div>
+            <ul>
+                <li>Programming Languages
+                    <ul>
+                        <li>C++</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </li>
+                <li>Web Development
+                    <ul>
+                        <li><abbr title="HyperText Markup Language">HTML</abbr></li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Node.js</li>
+                        <li>Express.js</li>
+                    </ul>
+                </li>
+                <li>Database Management
+                    <ul>
+                        <li>MySQL</li>
+                    </ul>
+                </li>
+                <li>Personal Skills
+                    <ul>
+                        <li>Teamwork</li>
+                        <li>Communication</li>
+                        <li>Problem Solving</li>
+                        <li>Presentation</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
 
-        <h3>My Skills Chart</h3>
-        <canvas id="skillChart" width="300" height="150">
-            A bar chart showing my skill levels.
-        </canvas>
+        <!-- Block 2: Skill Levels and Chart -->
+        <div>
+            <h3>Skill Levels</h3>
 
-        <h3>My Learning Roadmap</h3>
-        <ol>
-            <li>Strengthen programming fundamentals</li>
-            <li>Improve frontend development skills</li>
-            <li>Develop stronger JavaScript knowledge</li>
-            <li>Learn and practice backend development</li>
-            <li>Improve database design and management</li>
-            <li>Build and deploy full-stack applications</li>
-        </ol>
+            <p class="skill-level">
+                <label for="lvl-html">HTML</label>
+                <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+            </p>
 
-        <h3>Tools I Use</h3>
-        <dl>
-            <dt>Visual Studio Code</dt>
-            <dd>My main code editor for writing and managing programming projects.</dd>
+            <p class="skill-level">
+                <label for="lvl-python">Python</label>
+                <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+            </p>
 
-            <dt>Google Chrome DevTools</dt>
-            <dd>Helps me inspect webpages and identify frontend errors.</dd>
+            <p class="skill-level">
+                <label for="lvl-js">JavaScript</label>
+                <meter id="lvl-js" value="0.2" min="0" max="1"
+                       low="0.3" high="0.7" optimum="1">20%</meter>
+            </p>
 
-            <dt>Git and GitHub</dt>
-            <dd>Help me track code changes and collaborate with other developers.</dd>
+            <p class="skill-level">
+                <label for="lvl-cpp">C++</label>
+                <meter id="lvl-cpp" value="0.5" min="0" max="1">50%</meter>
+            </p>
 
-            <dt>MySQL</dt>
-            <dd>A database management system I use when working with application data.</dd>
-        </dl>
-    </section>
+            <h3>My Skills Chart</h3>
+            <canvas id="skillChart" width="300" height="150">
+                A bar chart showing my skill levels.
+            </canvas>
+        </div>
 
-    <section id="projects">
-        <h2>My Projects</h2>
+        <!-- Block 3: Learning Roadmap -->
+        <div>
+            <h3>My Learning Roadmap</h3>
 
-        <article>
+            <ol>
+                <li>Strengthen programming fundamentals</li>
+                <li>Improve frontend development skills</li>
+                <li>Develop stronger JavaScript knowledge</li>
+                <li>Learn and practice backend development</li>
+                <li>Improve database design and management</li>
+                <li>Build and deploy full-stack applications</li>
+            </ol>
+        </div>
+
+        <!-- Block 4: Tools I Use -->
+        <div>
+            <h3>Tools I Use</h3>
+
+            <dl>
+                <dt>Visual Studio Code</dt>
+                <dd>My main code editor for writing and managing programming projects.</dd>
+
+                <dt>Google Chrome DevTools</dt>
+                <dd>Helps me inspect webpages and identify frontend errors.</dd>
+
+                <dt>Git and GitHub</dt>
+                <dd>Help me track code changes and collaborate with other developers.</dd>
+
+                <dt>MySQL</dt>
+                <dd>A database management system I use when working with application data.</dd>
+            </dl>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-grid">
+
+        <article class="card">
             <h3>NEXUS – Emergency Response System<span class="badge">New</span></h3>
+
             <img class="screenshot"
-            src="images/nexus.png"
+                 src="images/nexus.png"
                  alt="NEXUS emergency response system project"
                  width="400">
+
             <p>
                 NEXUS is an emergency response and disaster management
                 platform designed to support emergency reporting,
@@ -234,12 +260,14 @@
             </p>
         </article>
 
-        <article>
+        <article class="card">
             <h3>MindRise – Mental Health and Peer-Support Platform<span class="badge">New</span></h3>
+
             <img class="screenshot"
-            src="images/mindrise.png"
+                 src="images/mindrise.png"
                  alt="MindRise mental health and peer-support platform project"
                  width="400">
+
             <p>
                 MindRise is a mobile-first mental health and peer-support
                 platform designed for Ethiopian youth. It aims to provide
@@ -248,24 +276,27 @@
             </p>
         </article>
 
-        <p>
-            <a href="projects.html">Explore My Projects in Detail</a>
-        </p>
-
-        <article>
+        <article class="card">
             <h3>My First Program</h3>
+
             <p>
                 One of the first programs I learned to write in C++ was:
                 <code>cout &lt;&lt; "Hello, World!" &lt;&lt; endl;</code>
             </p>
 
             <p>Here is a simple C++ loop:</p>
+
             <pre><code>for (int i = 0; i &lt; 3; i++) {
     cout &lt;&lt; "Hello, World!" &lt;&lt; endl;
 }</code></pre>
         </article>
-    </section>
 
+    </div>
+
+    <p>
+        <a href="projects.html">Explore My Projects in Detail</a>
+    </p>
+</section>
     <section id="education">
         <h2>Education</h2>
         <h3>BSc in Software Engineering</h3>
