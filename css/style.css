@@ -2,12 +2,26 @@
 Portfolio stylesheet - Kidest Tilahun
 ====================================*/
 
-/* Palette
-Primary: #1f5fa8
-Dark: #22313f
-Accent: #f5a623
-Light: #f4f6f9
-*/
+/* ---------- Lab 25: CSS Variables ---------- */
+
+:root {
+    --primary: #1f5a8f;
+    --primary-dark: #0b2d55;
+    --accent: hsl(37, 91%, 55%);
+
+    --text: #22313f;
+    --muted: #5a6b7d;
+
+    --bg: #f4f6f9;
+    --surface: white;
+    --border: #d5dde8;
+
+    --overlay: rgba(255, 255, 255, 0.88);
+    --glow: #fff3dc;
+
+    --space: 1rem;
+    --radius: 0.5rem;
+}
 
 /* ---------- Reset ---------- */
 * {
@@ -17,8 +31,8 @@ Light: #f4f6f9
 /* ---------- Base ---------- */
 body {
     margin: 0;
-    background-color: #f4f6f9;
-    color: #22313f;
+    background-color: var(--bg);
+color: var(--text);
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
@@ -28,8 +42,7 @@ body {
 main {
     max-width: 900px;
     margin: 0 auto;
-    padding: 0 1rem;
-}
+padding: 0 var(--space);}
 
 /* ---------- Header ---------- */
 header {
@@ -37,7 +50,7 @@ header {
     padding: 2rem 1rem;
     background-image:
         url("../images/pattern.png"),
-        linear-gradient(135deg, #1f5fa8, #0b2d55);
+        linear-gradient(135deg, var(--primary), var(--primary-dark));
    background-size: auto, cover;
 background-repeat: repeat, no-repeat;
     background-position: top left, center;
@@ -62,7 +75,7 @@ nav a:hover {
     background-color: rgba(255,255,255,0.15);
 }
 header .btn {
-    background-color: hsl(37, 91%, 55%);
+    background-color: 	var(--accent);
     background-image: none;
     color: #22313f;
 }
@@ -71,7 +84,7 @@ header .btn {
 body > nav {
     position: sticky;
     top: 0;
-    background-color: #0b2d55;
+    background-color: var(--primary-dark);
     text-align: center;
     padding: 0.5rem;
 }
@@ -100,12 +113,12 @@ h3 {
 
 /* ---------- Links ---------- */
 a {
-    color: #1f5fa8;
+    color: var(--primary);
     text-decoration: none;
 }
 
 a:link {
-    color: #1f5fa8;
+    color: var(--primary);
 }
 
 a:visited {
@@ -139,13 +152,13 @@ mark {
 .tagline {
     text-align: center;
     font-size: 1.2rem;
-    color: #5a6b7d;
+color: var(--muted);
     letter-spacing: 1px;
 }
 
 .btn {
-    background-color: #1f5fa8;
-    background-image: linear-gradient(135deg, #1f5fa8, #174a84);
+    background-color: var(--primary);
+    background-image: linear-gradient(135deg, var(--primary), #174a84);
     color: white;
     font-family: inherit;
     font-size: 1rem;
@@ -161,21 +174,21 @@ mark {
 }
 
 .card {
-    background-color: white;
+background-color: var(--surface);
     padding: 1rem 1.5rem;
     margin: 1rem 0;
-    border: 1px solid #d5dde8;
+    border: 1px solid var(--border);
     border-left: 4px solid #f5a623;
 }
 
 /* ---------- Forms ---------- */
-input[type="text"],
+input[type="text" ],
 input[type="email"],
 input[type="number"],
 input[type="date"],
 select,
 textarea {
-    border: 2px solid #1f5fa8;
+    border: 2px solid var(--primary);
     font-family: inherit;
     font-size: 1rem;
     padding: 0.4rem;
@@ -199,7 +212,7 @@ label[for^="lvl"] {
 fieldset {
     margin: 0 0 1rem;
     padding: 1rem;
-    border: 2px solid #d5dde8;
+    border: 2px solid var(--border);
 }
 
 /* ---------- Link Icons ---------- */
@@ -221,7 +234,7 @@ a[download]::before {
 
 h2::before {
     content: "// ";
-    color: hsl(37, 91%, 55%);
+    color: 	var(--accent);
 }
 
 h2 + p::first-line {
@@ -250,12 +263,12 @@ ul ul {
 table {
     border-collapse: collapse;
     margin: 1rem 0;
-    background-color: white;
+    background-color: var(--surface);
 }
 
 th,
 td {
-    border: 1px solid #c5d0de;
+    border: 1px solid var(--border);
     padding: 0.5rem 0.75rem;
 }
 
@@ -284,7 +297,7 @@ nav a {
     display: inline-block;
     padding: 0.5rem 1rem;
     margin: 0.25rem;
-    border: 2px solid #1f5fa8;
+    border: 2px solid var(--primary);
 }
 
 /* ---------- Sections ---------- */
@@ -295,19 +308,15 @@ aside {
 }
 
 aside {
-    border-left: 6px solid hsl(37, 91%, 55%);
-    background-image: radial-gradient(
-        circle at top left,
-        #fff3dc,
-        white 70%
-    );
+    border-left: 6px solid 	var(--accent);
+    background-image: radial-gradient(circle at top left, var(--glow), var(--surface) 70%)
 }
 
 /* ---------- Contact ---------- */
 /* ---------- Contact ---------- */
 #contact {
     background-image:
-        linear-gradient(rgba(255,255,255,0.55), rgba(255,255,255,0.55)),
+        linear-gradient(var(--overlay), var(--overlay)),
         url("../images/contact-bg.jpg");
     background-size: cover;
     background-position: center;
@@ -353,9 +362,9 @@ dialog::backdrop {
 /* ---------- Code Example Box ---------- */
 pre {
     background-color: #22313f;
-    color: #f4f6f9;
+    color: var(--bg);
     padding: 1rem 1.5rem;
-    border: 1px solid #1f5fa8;
+    border: 1px solid var(--primary);
     border-left: 4px solid #f5a623;
     border-radius: 6px;
     overflow-x: auto;
@@ -390,7 +399,7 @@ a.back-to-top {
     position: fixed;
     bottom: 1.5rem;
     right: 1.5rem;
-    background-color: hsl(37, 91%, 55%);
+    background-color: 	var(--accent);
     color: #22313f;
     padding: 0.5rem 1rem;
     font-weight: 600;
@@ -400,11 +409,15 @@ a.back-to-top {
 }
 
 .badge {
+    --accent: #b03a2e;
+
     position: absolute;
     top: 0.75rem;
     right: 0.75rem;
-    background-color: hsl(37, 91%, 55%);
+
+    background-color: var(--accent);
     color: #22313f;
+
     font-size: 0.75rem;
     padding: 0.2rem 0.6rem;
     border-radius: 1rem;
@@ -429,8 +442,8 @@ a.back-to-top {
     width: 90%;
     max-width: 420px;
     padding: 2rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+background-color: var(--surface);
+    border: 1px solid var(--border);
     text-align: center;
 }
 /* ---------- Lab 23: Flexbox ---------- */
@@ -483,8 +496,8 @@ footer p {
 .contact-links p {
     margin: 0;
     padding: 0.4rem 0.8rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+background-color: var(--surface);
+    border: 1px solid var(--border);
 }
 .skill-level {
     display: flex;
@@ -524,4 +537,28 @@ dl {
 
 dd {
     margin-left: 0;
+}
+/* Lab 25: Form fields */
+
+input,
+select,
+textarea {
+    background-color: var(--surface);
+    color: var(--text);
+}/* Lab 25: Border-radius variable */
+
+.card {
+    border-radius: var(--radius);
+}
+
+.btn {
+    border-radius: var(--radius);
+}
+
+.contact-links p {
+    border-radius: var(--radius);
+}
+
+.thanks-box {
+    border-radius: var(--radius);
 }
